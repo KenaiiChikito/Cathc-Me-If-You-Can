@@ -2,8 +2,8 @@
 
 Prototipo 3D de sigilo (*Stealth Top-Down*) desarrollado en **Unity 6 (URP)** y **C#** para la Evaluación III de la asignatura **Gestión de Proyecto** (Ingeniería en Realidad Virtual y Diseño de Juegos Digitales — UBO).
 
-![Portada del Juego](<img width="1920" height="1080" alt="Catch Me If You Can" src="https://github.com/user-attachments/assets/9f2a7604-e0c3-4186-a573-fde71359151d" />
-)
+<img width="1920" height="1080" alt="Catch Me If You Can" src="https://github.com/user-attachments/assets/e234126a-6030-4b8d-ba7e-a17b2433cdfd" />
+
 
 ---
 
