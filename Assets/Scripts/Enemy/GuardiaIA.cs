@@ -14,13 +14,13 @@ public class GuardiaIA : MonoBehaviour
     public float anguloVision = 60f; //este es el cono de vision 
     public LayerMask capaObstaculos; // Marcar solo el layer de las murallas si no se va todo a chuchuncolandia
 
-    private NavMeshAgent agente; //Esto me busca el componente NavMeshAgent del enemigo
+    private NavMeshAgent agente;
     private Transform jugador;
     private int indiceActual = 0; 
 
     void Start()
     {
-        agente = GetComponent<NavMeshAgent>(); //Mentira aqui toma el componente de NavMeshAgent xD lo de arriba verifica si existe en el objeto
+        agente = GetComponent<NavMeshAgent>(); //Aqui toma el componente de NavMeshAgent xD lo de arriba verifica si existe en el objeto
         jugador = GameObject.FindGameObjectWithTag("Player").transform; //Con esto busca al objeto con tag Player
 
         if (puntosPatrulla.Length > 0) //Aqui revisa si le quedan puntos donde puede ir
