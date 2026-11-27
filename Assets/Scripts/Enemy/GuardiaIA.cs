@@ -6,30 +6,30 @@ public class GuardiaIA : MonoBehaviour
 {
     [Header("Patrulla y Velocidad")]
     public Transform[] puntosPatrulla; // Aqui van los puntos vacios del mapa
-    public float velocidadPatrulla = 2.0f;
-    public float velocidadPersecucion = 3.2f;
+    public float velocidadPatrulla = 2.0f; //Velocidad de movimiento estandar
+    public float velocidadPersecucion = 3.2f; //Aumenta cuando comienza a perseguir al enemigo
 
-    [Header("Detección")]
-    public float rangoVision = 9f;
-    public float anguloVision = 60f;
+    [Header("DetecciÃ³n")]
+    public float rangoVision = 9f; //este es del Gizmos (la esferita amarilla
+    public float anguloVision = 60f; //este es el cono de vision 
     public LayerMask capaObstaculos; // Marcar solo el layer de las murallas si no se va todo a chuchuncolandia
 
-    private NavMeshAgent agente;
+    private NavMeshAgent agente; //Esto me busca el componente NavMeshAgent del enemigo
     private Transform jugador;
-    private int indiceActual = 0;
+    private int indiceActual = 0; 
 
     void Start()
     {
-        agente = GetComponent<NavMeshAgent>();
-        jugador = GameObject.FindGameObjectWithTag("Player").transform;
+        agente = GetComponent<NavMeshAgent>(); //Mentira aqui toma el componente de NavMeshAgent xD lo de arriba verifica si existe en el objeto
+        jugador = GameObject.FindGameObjectWithTag("Player").transform; //Con esto busca al objeto con tag Player
 
-        if (puntosPatrulla.Length > 0)
-            agente.SetDestination(puntosPatrulla[0].position);
+        if (puntosPatrulla.Length > 0) //Aqui revisa si le quedan puntos donde puede ir
+            agente.SetDestination(puntosPatrulla[0].position); //si le quedan puntos donde ir va hacia el siguiente en la lista
     }
 
     void Update()
     {
-        if (PuedeVerJugador())
+        if (PuedeVerJugador()) //si ve al jugador dispara persecucion
         {
             agente.speed = velocidadPersecucion;
             agente.SetDestination(jugador.position);
@@ -47,7 +47,7 @@ public class GuardiaIA : MonoBehaviour
 
     void Patrullar()
     {
-        if (puntosPatrulla.Length == 0) return;
+        if (puntosPatrulla.Length == 0) return; //Si no hay puntos va al siguiente, aqui revisa si quedan puntos a los que ir en la lista
 
         // Pasa al siguiente punto en
         // bucle cuando llega al actual
@@ -89,7 +89,7 @@ public class GuardiaIA : MonoBehaviour
         return false;
     }
 
-    // Dibuja el rango y el cono en la escena para ajustarlo con la luz de la linterna
+    // Dibuja el rango y el cono en la escena para ajustarlo con la luz de la lightpot
     void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.yellow;
