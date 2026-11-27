@@ -20,7 +20,8 @@ El objetivo técnico del proyecto es implementar navegación autónoma (`NavMesh
 * **Progresión y Puerta Secreta (`GameManager.cs`):** Recolección desacoplada por `Tags` (`Botin`, `Salida`). Al recoger 3 botines se desactiva la muralla que protege el 4.º botín, habilitando la extracción.
 * **Interfaz Procedural (`MenuPrincipal.cs` / `GameManager.cs`):** Generación dinámica por código de los menús de Inicio, Pausa (`ESC`) y Fin de Nivel gestionados con `Time.timeScale`.
 
-![Gameplay y Detección](Docs/gameplay_ia.png)
+<img width="1152" height="648" alt="Catch Me If You Can" src="https://github.com/user-attachments/assets/fc449188-2956-4ad7-8a1a-7fc8d0453300" />
+
 
 ---
 
@@ -48,13 +49,6 @@ El código está dividido en 4 scripts independientes bajo el principio de respo
 
 ---
 
-## 📊 Rendimiento (Unity Profiler)
-* **Presupuesto fijado:** 60 FPS (`16,6 ms`/frame) y máximo `2,0 ms` para IA con 3 agentes simultáneos.
-* **Resultado medido:** **`4,27 ms`** por frame total (+200 FPS) y **`0,65 ms`** en Scripts (IA + Gameplay).
-
-![Unity Profiler](Docs/profiler.png)
-
----
 
 ## 🤖 Declaración de Uso de IA y Referencias
 * **Uso de Asistentes de IA:** Se utilizó apoyo de **Gemini (IA)** para la generación procedural de los elementos de interfaz UI (`Canvas`, paneles y botones en `GameManager` y `MenuPrincipal`) por tiempo acotado de desarrollo, así como apoyo puntual en el reemplazo de `Raycast` por `Physics.SphereCast` y la visualización con `Gizmos`. Toda la integración, ajuste de parámetros y pruebas fueron realizados por el autor.
