@@ -6,10 +6,10 @@ using UnityEngine.InputSystem.UI;
 
 public class MenuPrincipal : MonoBehaviour
 {
-    [Header("Configuración del Menú")]
+    [Header("ConfiguraciÃ³n del MenÃº")]
     public string tituloJuego = "CATCH ME IF YOU CAN";
     public string nombreEscenaJuego = "SampleScene";
-    public Sprite imagenDeFondo; // Aqui debo añadir la imagen de fondo 
+    public Sprite imagenDeFondo; // Aqui debo aÃ±adir la imagen de fondo 
 
     void Start()
     {
@@ -40,7 +40,7 @@ public class MenuPrincipal : MonoBehaviour
         fondoObj.transform.SetParent(canvasObj.transform, false);
         Image fondoImg = fondoObj.AddComponent<Image>();
 
-        // Si le pongo imagen la usa si no deja el fondo oscuro por defecto
+        // Si le pongo imagen la usa si no deja el fondo oscuro por defecto (no encuentro donde cambiarle el color revisar mas tarde)
         if (imagenDeFondo != null)
         {
             fondoImg.sprite = imagenDeFondo;
