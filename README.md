@@ -60,5 +60,6 @@ El código está dividido en 4 scripts independientes bajo el principio de respo
 
 ## 👤 Autor y Enlaces
 * **Juan Gómez Cornejo** — Ingeniería en Realidad Virtual y Diseño de Juegos Digitales (UBO)
-* **Demo jugable (Itch.io):** https://itch.io
-* **Portafolio Web:** https://github.io
+* **Demo jugable (Itch.io):** [https://itch.io](https://kenaiichikito.itch.io/catch-me-if-you-can)
+* **Portafolio Web:** [https://github.io](https://kenaiichikito.github.io/JGCPortfolio/)
+*  **Behance del prototipo:** https://www.behance.net/gallery/259096901/Catch-Me-If-You-Can
