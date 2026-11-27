@@ -35,13 +35,11 @@ El código está dividido en 4 scripts independientes bajo el principio de respo
 ---
 
 ## 🚀 Cómo Ejecutar el Proyecto
-1. Clona o descarga este repositorio:
-   ```bash
-   git clone https://github.com
-   ```
-2. Abre **Unity Hub**, haz clic en **Add > Add project from disk** y selecciona la carpeta del proyecto (desarrollado en **Unity 6000.3 / Unity 6 URP**).
-3. En la ventana *Project*, ve a `Assets/Scenes/` y abre la escena **`Menu`**.
-4. Presiona el botón **Play** en el editor para iniciar desde el menú principal.
+1. Ve a mi [itch.io](https://kenaiichikito.itch.io/catch-me-if-you-can)
+2. Descarga el .zip.
+3. Descomprimelo y ejecuta el .exe llamado Catch-Me-If-You-Can.exe
+4. Y listo
+# Disclaimer: Recordar que esto es solo un prototipo de juego rapido el cual no esta completo, es solo 1 nivel para poder hacer revision de conocimientos.
 
 ### Controles
 * **W A S D / Flechas:** Mover al jugador.
