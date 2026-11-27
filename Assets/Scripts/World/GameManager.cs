@@ -7,12 +7,13 @@ using UnityEngine.InputSystem.UI;
 
 public class GameManager : MonoBehaviour
 {
-    [Header("Objetivos y Puerta")]
+    [Header("Objetivos y Puerta")] //Recordatorio, los Headers me sirven para que en el inspector de Unity me salgan "separados" por "categoria" y no tener todo
+                                    // desparramado en el inspector y saber que cosa toca que cosa
     public int botinParaAbrirPuerta = 3;
     public int botinTotal = 4;
     public GameObject puertaSecreta; // Aqui debo arrastrar la puerta del 4to botin
 
-    [Header("Escena del Menú Principal")]
+    [Header("Escena del MenÃº Principal")]
     public string nombreEscenaMenu = "Menu";
 
     private int botinRecogido = 0;
@@ -47,7 +48,7 @@ public class GameManager : MonoBehaviour
         {
             botinRecogido++;
             Destroy(other.gameObject);
-            Debug.Log("Botín: " + botinRecogido + "/" + botinTotal);
+            Debug.Log("BotÃ­n: " + botinRecogido + "/" + botinTotal);
 
             // Al tomar 3 botines se abre la puerta del 4to
             if (botinRecogido == botinParaAbrirPuerta && puertaSecreta != null)
@@ -106,9 +107,9 @@ public class GameManager : MonoBehaviour
 
         // Menu de victoria
         panelVictoria = CrearPanelBase(canvasObj.transform, "PanelVictoria", new Color(0f, 0f, 0f, 0.85f));
-        CrearTexto(panelVictoria.transform, "¡NIVEL COMPLETADO!", new Vector2(0, 180), 60, Color.yellow);
+        CrearTexto(panelVictoria.transform, "Â¡NIVEL COMPLETADO!", new Vector2(0, 180), 60, Color.yellow);
         CrearBoton(panelVictoria.transform, "Reiniciar", new Vector2(0, 40), new Color(0.2f, 0.55f, 0.35f, 1f), BotonReiniciar);
-        CrearBoton(panelVictoria.transform, "Menú Principal", new Vector2(0, -60), new Color(0.25f, 0.25f, 0.3f, 1f), BotonMenu);
+        CrearBoton(panelVictoria.transform, "MenÃº Principal", new Vector2(0, -60), new Color(0.25f, 0.25f, 0.3f, 1f), BotonMenu);
         CrearBoton(panelVictoria.transform, "Salir", new Vector2(0, -160), new Color(0.65f, 0.2f, 0.2f, 1f), BotonSalir);
         panelVictoria.SetActive(false);
 
@@ -116,7 +117,7 @@ public class GameManager : MonoBehaviour
         panelPausa = CrearPanelBase(canvasObj.transform, "PanelPausa", new Color(0f, 0f, 0f, 0.75f));
         CrearTexto(panelPausa.transform, "PAUSA", new Vector2(0, 180), 60, Color.white);
         CrearBoton(panelPausa.transform, "Continuar", new Vector2(0, 40), new Color(0.2f, 0.55f, 0.35f, 1f), ReanudarJuego);
-        CrearBoton(panelPausa.transform, "Menú Principal", new Vector2(0, -60), new Color(0.25f, 0.25f, 0.3f, 1f), BotonMenu);
+        CrearBoton(panelPausa.transform, "MenÃº Principal", new Vector2(0, -60), new Color(0.25f, 0.25f, 0.3f, 1f), BotonMenu);
         CrearBoton(panelPausa.transform, "Salir", new Vector2(0, -160), new Color(0.65f, 0.2f, 0.2f, 1f), BotonSalir);
         panelPausa.SetActive(false);
     }
