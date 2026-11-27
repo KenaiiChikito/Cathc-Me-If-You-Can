@@ -51,7 +51,7 @@ El código está dividido en 4 scripts independientes bajo el principio de respo
 ## 🤖 Declaración de Uso de IA y Referencias
 * **Uso de Asistentes de IA:** Se utilizó apoyo de **Gemini (IA)** para la generación procedural de los elementos de interfaz UI (`Canvas`, paneles y botones en `GameManager` y `MenuPrincipal`) por tiempo acotado de desarrollo, así como apoyo puntual en el reemplazo de `Raycast` por `Physics.SphereCast` y la visualización con `Gizmos`. Toda la integración, ajuste de parámetros y pruebas fueron realizados por el autor.
 * **Tutoriales de referencia:**
-  * [Patrullaje por puntos con NavMeshAgent en Unity]([https://youtube.com](https://www.youtube.com/watch?v=Rnalcmoqs_U))
+  * [Patrullaje por puntos con NavMeshAgent en Unity](https://youtube.com(https://www.youtube.com/watch?v=Rnalcmoqs_U))
   * [Cono de visión y detección con Raycast / LayerMask]([https://youtube.com](https://www.youtube.com/watch?v=j1-OyLo77ss))
   * [Movimiento Top-Down con Rigidbody]([https://youtube.com](https://www.youtube.com/watch?v=tFblCEFQoTs))
   * [Recolección por Trigger]([https://youtube.com](https://www.youtube.com/watch?v=-4GDzNz2t8M))
